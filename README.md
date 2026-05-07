@@ -23,5 +23,19 @@ I designed this course for software engineers willing to develop a Data Engineer
 <p align="justify">
 This Course is using the Apache Spark 3.x. I have tested all the source code and examples used in this Course on Apache Spark 3.0.0 open-source distribution.
 </p>
+<p align="justify">
+<h3>Local Spark Setup steops</h3>
+	1. Download Java (jdk21)
+	2. Download Python (3.11.9 (3.13 was giving issues while running spark-submit with a program))
+	3. Download Spark
+	4. Download HADOOP Winutils : https://github.com/cdarlint/winutils 
+	5. setx SPARK_HOME "D:\Program Files\spark"
+	6. setx PYSPARK_PYTHON python
+	7. setx JAVA_HOME "D:\Program Files\jdk-21"
+	8. setx HADOOP_HOME "D:\Program Files\hadoop-3.3.6"
+	9. Update path to include bin location e.g. "D:\Program Files\jdk-21\bin"
+	10. include \bin to PATH Edit Environment Variable of your account -> %SPARK_HOME%\bin
+Check if it is working by running pyspark
+</p>
 
 </div>
