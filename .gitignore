@@ -2,9 +2,10 @@
 */.ipynb*
 *Untitled*
 */dataSink/*
-*/.idea*
+*.idea*
 */app-logs*
 *__pycache__*
+*.env*
 
 *.crc
 *.parquet
